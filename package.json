@@ -1,0 +1,5 @@
+{
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent", "*"
+  }
+}
